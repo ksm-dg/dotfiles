@@ -3,3 +3,4 @@
 *.pyc
 .env
 .gitconfig.local
+.config/opencode/service.json
