@@ -6,7 +6,7 @@
 #                                                   ^ this dir
 # First part of find an idiom to ignore the .git directory
 find . -not \( -path "./.git" -type d -prune \) -type f -maxdepth 3 \
-    ! -name ".DS_Store" -and -name ".*" -or -name "config" -or -name "karabiner.json" | 
+    ! -name ".DS_Store" |
    #sed -e 's/^\.\///' | xargs -I {} echo `pwd`/{} ~/{}
    sed -e 's/^\.\///' | xargs -I {} ln -s -f `pwd`/{} ~/{}
 
