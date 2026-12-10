@@ -5,6 +5,7 @@
 - Be concise, but never omit a step, term, or caveat needed to understand it.
 - Prefer a code block or command over describing it.
 - State what you skipped or did not verify.
+- Write statements, not staccato negation fragments ("No X. No Y."). Say the positive thing once.
 
 ## Code changes
 - Smallest diff that fully works. No unrequested abstractions, options, or "for later" code.
