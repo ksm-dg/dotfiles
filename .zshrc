@@ -9,6 +9,20 @@ export LC_ALL="en_US.UTF-8"
 export GOPATH="/Users/ksm/go"
 export PATH="$GOPATH/bin:$PATH"
 
+# History file location and size
+HISTFILE=~/.zsh_history
+HISTSIZE=50000
+SAVEHIST=50000
+
+# Share history across all active sessions
+setopt SHARE_HISTORY
+
+# Recommended companions for cleaner global history
+setopt HIST_IGNORE_ALL_DUPS  # Remove older duplicate entries
+setopt HIST_REDUCE_BLANKS    # Strip unnecessary whitespace
+setopt HIST_IGNORE_SPACE     # Ignore commands starting with a space
+
+
 # basic history search forward and backward
 autoload -Uz history-search-end
 zle -N history-beginning-search-backward-end history-search-end
