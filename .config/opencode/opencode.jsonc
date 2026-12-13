@@ -1,5 +1,8 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "~/.agents/skills/unslop/SKILL.md"
+  ],
   "permission": {
     "read": "allow",
     "glob": "allow",
@@ -42,6 +45,20 @@
     "ha-mcp": {
       "type": "remote",
       "url": "{env:HOME_ASSISTANT_MCP_URL}"
+    },
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/ksm/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/Users/ksm",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
     }
   },
   "provider": {

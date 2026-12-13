@@ -1,6 +1,7 @@
 # Global instructions
 
 ## Communication
+- Use the "unslop" skill at all times
 - Lead with the answer; no preamble.
 - Be concise, but never omit a step, term, or caveat needed to understand it.
 - Prefer a code block or command over describing it.
