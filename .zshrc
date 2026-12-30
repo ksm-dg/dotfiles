@@ -3,11 +3,11 @@ if [ -f ~/.env ]; then
     source ~/.env
 fi
 
-source ~/.env
 export LANG="en_US.UTF-8"
 export LC_ALL="en_US.UTF-8"
 export GOPATH="/Users/ksm/go"
 export PATH="$GOPATH/bin:$PATH"
+export OPENCODE_SERVER_PORT=4096
 
 # History file location and size
 HISTFILE=~/.zsh_history

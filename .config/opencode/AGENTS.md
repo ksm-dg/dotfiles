@@ -20,6 +20,7 @@
 - Never use `sudo`. Stop and tell me what needed it.
 - Read-only commands are fine. Don't read `~/.ssh`, `~/.aws`, `.env*`, keychains, or credential files.
 - If a secret enters context, say so immediately and never repeat the value.
+- Never automatically do a git push without asking 
 
 ## Problem Solving
 - Ask first when a decision is ambiguous or expensive to reverse. Otherwise pick the obvious default, state it in one line, and proceed.
