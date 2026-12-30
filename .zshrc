@@ -56,11 +56,30 @@ PROMPT='%F{cyan}%~%f$(_prompt_venv)${vcs_info_msg_0_}
 %F{green}❯%f '
 
 alias ls="/opt/homebrew/opt/coreutils/libexec/gnubin/ls --color --group-directories-first"
-alias ll="ls --group-directories-first -GFlash"
+alias ll="ls --group-directories-first -GFlasht"
 alias l.="ls -ld .?*"
 alias cp="/opt/homebrew/opt/coreutils/libexec/gnubin/cp"
 alias ggraph='git log --graph --pretty="%C(Yellow)%h  %C(reset)%ad (%C(Green)%cr%C(reset))%x09 %C(Cyan)%an: %C(reset)%s %C(auto)%d" --date=short'
 alias grepr="grep -rn --color=always --exclude-dir=.git"
+
+calc() {
+  uvx --offline --python 3.15 \
+    --with numpy \
+    --with scipy \
+    --with matplotlib \
+    --with plotly \
+    --with pandas \
+    --with polars \
+    ipython -i -c "
+lazy import numpy as np
+lazy import scipy as sp
+lazy import matplotlib.pyplot as plt
+lazy import plotly.express as px
+lazy import plotly.graph_objects as go
+lazy import pandas as pd
+lazy import polars as pl
+" -- "$@"
+}
 
 bindkey "\e[H"    beginning-of-line
 bindkey "\e[F"    end-of-line
